@@ -1,0 +1,168 @@
+:root {
+    --primary-green: #1b3022; /* Color del header en el video */
+    --accent-green: #2d5a27;
+    --bg-cream: #f4f7f5;
+    --text-dark: #333;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background-color: var(--bg-cream);
+    margin: 0;
+    color: var(--text-dark);
+}
+
+/* Header estilizado */
+header {
+    background-color: var(--primary-green);
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--white);
+}
+
+.search-container input {
+    padding: 10px 20px;
+    border-radius: 25px; /* Buscador ovalado como en la foto */
+    border: none;
+    width: 300px;
+}
+
+/* Contenedor Principal con Sidebar lateral */
+.main-layout {
+    display: flex;
+    padding: 30px 50px;
+    gap: 30px;
+}
+
+/* Sidebar de categorías */
+.sidebar {
+    width: 200px;
+    flex-shrink: 0;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 12px 15px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar li:hover {
+    background-color: #e0eadd;
+    color: var(--accent-green);
+}
+
+/* Grid de productos prolijo */
+#productsContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+.product-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05); /* Sombra suave */
+    transition: transform 0.2s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    width: 120px; /* Tamaño controlado para las pizzas */
+    border-radius: 20%;
+    margin-bottom: 15px;
+}
+
+.add-btn {
+    background-color: var(--primary-green);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: 600;
+}
+
+/*Estilos de carrito */ 
+.cart-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* 2 partes para productos, 1 para resumen */
+    gap: 30px;
+    padding: 40px 50px;
+}
+
+.cart-item-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.item-info-main { display: flex; align-items: center; gap: 20px; }
+.item-info-main img { border-radius: 12px; }
+.item-img-placeholder { width: 60px; height: 60px; background: #eee; border-radius: 50%; }
+
+.qty-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #f1f1f1;
+    padding: 5px 15px;
+    border-radius: 25px;
+}
+
+.qty-btn { border: none; background: none; cursor: pointer; font-weight: bold; font-size: 1.2rem; }
+
+/* Sección Resumen */
+.cart-summary {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    height: fit-content;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.total-row { font-size: 1.5rem; margin-top: 20px; }
+
+.checkout-btn {
+    background-color: var(--primary-green);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.clear-cart-btn {
+    background: none;
+    border: 1px solid #ff7675;
+    color: #ff7675;
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+

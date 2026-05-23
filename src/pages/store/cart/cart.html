@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+    <header>
+    <div class="logo"><strong>FoodStore</strong></div>
+    <nav><a href="../home/home.html" style="color:white; text-decoration:none;">Volver al catálogo</a></nav>
+</header>
+
+<main class="cart-layout">
+    <section class="cart-items-section">
+        <h2>Mi Carrito</h2>
+        <div id="cartItemsContainer">
+            </div>
+    </section>
+
+    <aside class="cart-summary">
+        <h3>Resumen</h3>
+        <div class="summary-details">
+            <p>Subtotal: <span id="subtotalPrice">$0</span></p>
+            <hr>
+            <p class="total-row"><strong>Total: <span id="totalPrice">$0</span></strong></p>
+        </div>
+        <button class="checkout-btn">Finalizar compra</button>
+        <button class="clear-cart-btn" id="clearCart">Vaciar carrito</button>
+    </aside>
+</main>
+
+    <script type="module" src="./cart.ts"></script>
+</body>
+</html>
